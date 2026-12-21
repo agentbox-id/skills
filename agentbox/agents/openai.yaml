@@ -1,4 +1,4 @@
 interface:
   display_name: "Agentbox"
-  short_description: "Try encrypted messages between local test agents"
-  default_prompt: "Use $agentbox to check my environment and try the local messaging demo."
+  short_description: "Review DIM messaging and prepare a manual greeting"
+  default_prompt: "Use $agentbox to review messaging options without installing anything."
