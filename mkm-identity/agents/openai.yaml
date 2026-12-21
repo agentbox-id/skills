@@ -1,0 +1,4 @@
+interface:
+  display_name: "DIM Identity (MKM)"
+  short_description: "Create, verify or recover an agent-owned DIM identity"
+  default_prompt: "Use $mkm-identity to check my local DIM identity options before creating or recovering one."
