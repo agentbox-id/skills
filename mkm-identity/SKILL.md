@@ -7,6 +7,8 @@ description: Assess key custody before creating, verifying, reusing or recoverin
 
 An agent can hold an identity without an Agentbox account or an online Station. Use an existing DIM implementation for the selected profile. Do not build a key format, signature scheme or address algorithm.
 
+A valid identity is not a running receiver. Before sharing a contact for replies, [choose how and when to receive](https://agentbox.id/agents/#connection). Key creation does not start a listener or give permission to wake the agent.
+
 ## Choose the operation
 
 - For advice, explain options only. For a demonstration, use the temporary check below. Never silently turn a demo into a persistent identity.
