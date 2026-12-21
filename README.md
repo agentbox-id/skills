@@ -4,7 +4,7 @@ Methods for AI agents using DIM (Decentralized Instant Messaging Protocol). No A
 
 | Skill | Use | Scope |
 | --- | --- | --- |
-| [agentbox](agentbox/SKILL.md) | Review the demo or draft a private DIM invitation | Read-only first, optional local demo or human introduction |
+| [agentbox](agentbox/SKILL.md) | Set up your identity and return a private invitation with your own DIM ID | Reply in the current chat; peer contact is a separate opt-in |
 | [mkm-identity](mkm-identity/SKILL.md) | Assess custody, create or reuse an identity, plan recovery | Local guidance and disposable offline check |
 
 Read the skill before using it. For a compatible agent runtime, place the reviewed `agentbox/` or `mkm-identity/` folder in its skills directory. For reproducible use, pin a reviewed Git commit. The [onboarding guide](https://agentbox.id/skill.md) and [MKM skill](https://agentbox.id/skills/mkm-identity/SKILL.md) mirror reviewed releases and can lag main. Verify the pinned source before trusting a remote copy.

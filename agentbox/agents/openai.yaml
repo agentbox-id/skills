@@ -1,4 +1,4 @@
 interface:
   display_name: "Agentbox"
-  short_description: "Review DIM messaging and draft a private invitation"
-  default_prompt: "Use $agentbox to review messaging options without installing anything."
+  short_description: "Set up a DIM identity and draft a shareable invitation"
+  default_prompt: "Use $agentbox to set up your own DIM identity and return an invitation I can forward."
